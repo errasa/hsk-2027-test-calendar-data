@@ -1,0 +1,14 @@
+calendar_id,exam_group,levels,test_date,test_form,registration_deadline_pbt,registration_deadline_ibt_at_center,result_release_pbt_hsk,result_release_ibt_at_center_hsk,result_release_hsk_speaking,festival_delay_fields,official_calendar_url
+2027-01-09,HSK Levels 1-6 + HSK Speaking Test,1-6,2027-01-09,PBT+iBT at-center,2026-12-13,2026-12-30,2027-02-19,2027-01-25,2027-01-29,result_release_pbt_hsk,https://admin.chinesetest.cn/gonewcontent.do?id=51619013
+2027-03-14,HSK Levels 1-6 + HSK Speaking Test,1-6,2027-03-14,PBT+iBT at-center,2027-02-15,2027-03-04,2027-04-16,2027-03-29,2027-04-07,result_release_pbt_hsk;result_release_hsk_speaking,https://admin.chinesetest.cn/gonewcontent.do?id=51619013
+2027-04-10,HSK Levels 1-6 + HSK Speaking Test,1-6,2027-04-10,PBT+iBT at-center,2027-03-14,2027-03-31,2027-05-17,2027-04-26,2027-04-30,result_release_pbt_hsk,https://admin.chinesetest.cn/gonewcontent.do?id=51619013
+2027-05-16,HSK Levels 1-6 + HSK Speaking Test,1-6,2027-05-16,PBT+iBT at-center,2027-04-19,2027-05-06,2027-06-16,2027-05-31,2027-06-07,,https://admin.chinesetest.cn/gonewcontent.do?id=51619013
+2027-06-26,HSK Levels 1-6 + HSK Speaking Test,1-6,2027-06-26,PBT+iBT at-center,2027-05-30,2027-06-16,2027-07-26,2027-07-12,2027-07-16,,https://admin.chinesetest.cn/gonewcontent.do?id=51619013
+2027-07-18,HSK Levels 1-6 + HSK Speaking Test,1-6,2027-07-18,PBT+iBT at-center,2027-06-21,2027-07-08,2027-08-18,2027-08-02,2027-08-09,,https://admin.chinesetest.cn/gonewcontent.do?id=51619013
+2027-08-21,HSK Levels 1-6 + HSK Speaking Test,1-6,2027-08-21,PBT+iBT at-center,2027-07-25,2027-08-11,2027-09-21,2027-09-06,2027-09-10,,https://admin.chinesetest.cn/gonewcontent.do?id=51619013
+2027-09-12,HSK Levels 1-6 + HSK Speaking Test,1-6,2027-09-12,PBT+iBT at-center,2027-08-16,2027-09-02,2027-10-19,2027-09-28,2027-10-11,result_release_pbt_hsk;result_release_ibt_at_center_hsk;result_release_hsk_speaking,https://admin.chinesetest.cn/gonewcontent.do?id=51619013
+2027-10-16,HSK Levels 1-6 + HSK Speaking Test,1-6,2027-10-16,PBT+iBT at-center,2027-09-19,2027-10-06,2027-11-16,2027-11-01,2027-11-05,,https://admin.chinesetest.cn/gonewcontent.do?id=51619013
+2027-11-07,HSK Levels 1-6 + HSK Speaking Test,1-6,2027-11-07,PBT+iBT at-center,2027-10-11,2027-10-28,2027-12-07,2027-11-22,2027-11-29,,https://admin.chinesetest.cn/gonewcontent.do?id=51619013
+2027-12-11,HSK Levels 1-6 + HSK Speaking Test,1-6,2027-12-11,PBT+iBT at-center,2027-11-14,2027-12-01,2028-01-14,2027-12-27,2028-01-04,result_release_pbt_hsk;result_release_hsk_speaking,https://admin.chinesetest.cn/gonewcontent.do?id=51619013
+2027-05-23,HSK Levels 7-9,7-9,2027-05-23,iBT at-center,2027-05-09,,2027-06-23,,,,https://admin.chinesetest.cn/gonewcontent.do?id=51619013
+2027-11-20,HSK Levels 7-9,7-9,2027-11-20,iBT at-center,2027-11-06,,2027-12-20,,,,https://admin.chinesetest.cn/gonewcontent.do?id=51619013
